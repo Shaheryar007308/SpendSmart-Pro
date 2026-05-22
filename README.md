@@ -25,11 +25,11 @@ A clean, modern and fully functional Android expense tracking application built 
 - **Build Tool**: Gradle
 
 ## 🚀 How to Run
-Clone the repository:
-Open project in Android Studio
-Sync Gradle
-Add your google-services.json file in app/ folder
-Run on emulator or physical device (min SDK 24)
+1.Clone the repository:
+2.Open project in Android Studio
+3.Sync Gradle
+4.Add your google-services.json file in app/ folder
+5.Run on emulator or physical device (min SDK 24)
 
 📋 SQA Test Results
 
