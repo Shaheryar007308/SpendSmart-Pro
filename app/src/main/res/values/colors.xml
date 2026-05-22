@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="primary_light">#DBEAFE</color>
+    <color name="accent">#10B981</color>   <!-- ← Added this -->
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FAFC</color>
+    <color name="colorBackground">#F8FAFC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="colorCard">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="colorTextPrimary">#1E293B</color>
+    <color name="colorTextSecondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Status Colors -->
+    <color name="income_green">#10B981</color>
+    <color name="expense_red">#EF4444</color>
+    <color name="colorIncome">#10B981</color>
+    <color name="balance_blue">#3B82F6</color>
+
+    <!-- Misc -->
+    <color name="pure_white">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="colorDivider">#E2E8F0</color>
+    <color name="colorStroke">#E2E8F0</color>
+
+</resources>

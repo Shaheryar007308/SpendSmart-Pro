@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813564574006",
+    "project_id": "spendsmartpro-c2679",
+    "storage_bucket": "spendsmartpro-c2679.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813564574006:android:6fb9fd3a5ac4dcf3819b97",
+        "android_client_info": {
+          "package_name": "com.spendsmart.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJp5rk5QLxhb3uVRXnwfKRfNHoiveYoVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

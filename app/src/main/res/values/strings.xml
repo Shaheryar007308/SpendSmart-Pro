@@ -1,0 +1,43 @@
+<resources>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="light_mode">Light Mode</string>
+    <string name="system_default">System Default</string>
+    <string name="theme_settings">Theme</string>
+    <string name="app_name">SpendSmart Pro</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="add_transaction">Add Transaction</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="delete_transaction">Delete Transaction</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="balance">Balance</string>
+    <string name="total_income">Total Income</string>
+    <string name="total_expense">Total Expense</string>
+    <string name="category">Category</string>
+    <string name="amount">Amount</string>
+    <string name="title">Title</string>
+    <string name="note">Note (Optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="logout">Logout</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="no_transactions">No transactions yet!\nTap + to add one.</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="transactions">Transactions</string>
+    <string name="charts">Charts</string>
+
+    <!-- Analytics & Charts Screen -->
+    <string name="analytics_charts">Analytics &amp; Charts</string>
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="this_month">This Month</string>
+    <string name="no_expense_data">No expense data for this month</string>
+    <string name="six_month_trend">6-Month Expense Trend</string>
+    <string name="monthly_overview">Monthly spending overview</string>
+    <string name="back">Back</string>
+    <string name="negative_balance_format">-%1$s</string>
+</resources>
