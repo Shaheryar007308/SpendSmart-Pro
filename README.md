@@ -25,10 +25,7 @@ A clean, modern and fully functional Android expense tracking application built 
 - **Build Tool**: Gradle
 
 ## 🚀 How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/SpendSmart-Pro.git
+Clone the repository:
 Open project in Android Studio
 Sync Gradle
 Add your google-services.json file in app/ folder
