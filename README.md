@@ -41,6 +41,7 @@ All major functionalities tested and verified.
 👨‍💻 Contributors
 
 Shaheryar Mukhtar
+Zaid Bin Naeem
 📄 License
 This project is for educational purposes (SQA Semester Project).
    
